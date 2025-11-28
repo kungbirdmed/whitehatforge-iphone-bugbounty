@@ -1,0 +1,67 @@
+whitehatforge-iphone-bugbounty/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+├── curriculum/
+│   ├── module00-orientation/
+│   │   ├── lesson.md
+│   │   ├── labs/
+│   │   │   ├── lab-setup-environment.md
+│   │   │   └── lab-proxy-setup.md
+│   │   └── quizzes/
+│   │       └── quiz-00.md
+│   │
+│   ├── module01-architecture/
+│   │   ├── lesson.md
+│   │   ├── visual-diagrams/
+│   │   │   └── ios-architecture.png
+│   │   └── labs/
+│   │       └── inspect-ipa.md
+│   │
+│   ├── module02-static-analysis/
+│   ├── module03-dynamic-analysis/
+│   ├── module04-networking/
+│   ├── module05-auth-keychain/
+│   ├── module06-logic-flaws/
+│   ├── module07-storage-icloud/
+│   ├── module08-sandbox-escape/
+│   ├── module09-webkit/
+│   ├── module10-apple-services/
+│   ├── module11-bug-reports/
+│   └── module12-publication/
+│
+├── ctf-challenges/
+│   ├── challenge-01-bundle-secrets/
+│   ├── challenge-02-session-token/
+│   ├── challenge-03-logic-flaw/
+│   └── writeups-template.md
+│
+├── labs/
+│   ├── frida/
+│   ├── burp-suite/
+│   ├── ios-simulator/
+│   └── sample-apps/
+│
+├── tools/
+│   ├── frida-scripts/
+│   │   ├── bypass-ssl-pinning.js
+│   │   ├── dump-keychain.js
+│   │   └── hook-functions.js
+│   ├── python-utils/
+│   │   └── ipa-extractor.py
+│   └── template-report/
+│       └── apple-bounty-report-template.md
+│
+├── docs/
+│   ├── images/
+│   ├── diagrams/
+│   └── glossary.md
+│
+└── publication-track/
+    ├── research-paper-template.md
+    ├── academic-format/
+    │   └── ieee-template.md
+    ├── blog-drafts/
+    └── sample-cve-request.md
